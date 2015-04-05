@@ -1,23 +1,41 @@
 ## The following are valid text entries for the keyword <item> tag
 
-+ **abolition**: promotes, disputes or discusses the abolition of slavery, including colonisation programmes supporting Sierra Leone and Liberia.
++ **abolition**: promotes, disputes or discusses the abolition of slavery, including colonisation programmes supporting Sierra Leone and Liberia
+  
 + **accidents**: reports, alludes to, or discusses a physical accident or mishap, regardless of factuality
+  
 + **agriculture**: reports or discusses the growth, sale or consumptions of agricultural products in text or statistical measures
+  
 + **alcohol**: reports or discusses the production, sale or consumption of alcohol or the components thereof if specially addressing the production or consumption of alcohol
+  
 + **Anglo-American relations**: reports or discusses any event or processes that illustrates or affects the political, economic, cultural or social relationship between the citizens or government of the United States of American and the United Kingdom or their constituent parts
+  
 + **bequests**: reports or discusses bequest, formal, informal or contested, of deceased individuals
+  
 + **border dispute**: reports or discusses disputes over territory between two identifiable cultural or political groups, actual or possible
-+ **botany**: defunct; remove.
+  
++ **botany**: defunct; remove
+  
 + **census**: reports or discusses official census returns; for informal discussions of population, see *demography*
+  
 + **charity**: reports or discusses acts of charity, monetary or in kind, of any description
+  
 + **colonial economy**: reports or discusses the state or change in the economy of a contemporary, former, or future British colony, including all areas that are or were part of the United States of America, before or after 1783 
+  
 + **colonial government**: reports or discusses the nature or actions of the government of a contemporary, former, or future British colony, including all areas that are or were part of the United States of America, before or after 1783; for discussions of intra-colonial politics, including political parties, factions or movements, see *colonial politics*
+  
 + **colonial politics**: reports or discusses the nature or actions of the political parties, factions or movements a contemporary, former, or future British colony, including all areas that are or were part of the United States of America, before or after 1783, whether these directly affect the politics United Kingdom or are merely included as miscellaneous or anecdotal material
+  
 + **crime**: reports or discusses any action deemed to be unlawful by formal or informal assessment; for murder as a result of political or factional conflict, see *war*
+  
 + **currency**: reports or discusses the nature, material composition or changes to units of currency, whether imperial, domestic, international or colonial or whether formal or informally denominated
+  
 + demography
+  
 + disease
+  
 + earthquake
+  
 + economic migration
 + education
 + embargoes
