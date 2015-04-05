@@ -1,3 +1,3 @@
-Welcome to the Colonial Newspaper Database Wiki!
+Welcome
 
-[Valid Keywords](https://github.com/mhbeals/Colonial-Newspaper-Database/wiki/Keyword-Definitions--item-)
+This site provides documentation for the TEI encoding decisions made for the [Colonial News Database](https://github.com/mhbeals/Colonial-Newspaper-Database)
