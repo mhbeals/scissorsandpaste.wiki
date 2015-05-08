@@ -41,6 +41,7 @@
 + embargoes
 + emigration
 + fashion
++ female emigration
 + filibustering
 + fire
 + foreign relations
