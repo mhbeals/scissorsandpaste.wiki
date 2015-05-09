@@ -4,7 +4,7 @@
   
 + **accidents**: reports, alludes to, or discusses a physical accident or mishap, regardless of factuality
   
-+ **agriculture**: reports or discusses the growth, sale or consumptions of agricultural products in text or statistical measures
++ **agriculture**: reports or discusses the growth, sale or consumption of agricultural products in text or via statistical measures
   
 + **alcohol**: reports or discusses the production, sale or consumption of alcohol or the components thereof if specially addressing the production or consumption of alcohol
   
@@ -13,8 +13,6 @@
 + **bequests**: reports or discusses bequest, formal, informal or contested, of deceased individuals
   
 + **border dispute**: reports or discusses disputes over territory between two identifiable cultural or political groups, actual or possible
-  
-+ **botany**: defunct; remove
   
 + **census**: reports or discusses official census returns; for informal discussions of population, see *demography*
   
@@ -90,7 +88,9 @@
 + textiles
 + theatre
 + timber trade
-+ trade
+
++ **trade**: reports or discusses international trade, whether the practicalities or the diplomatic, environmental or military matters that effect it
+
 + transportation
 + wages
 + war
