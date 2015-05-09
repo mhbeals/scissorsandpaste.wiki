@@ -29,11 +29,8 @@
 + **currency**: reports or discusses the nature, material composition or changes to units of currency, whether imperial, domestic, international or colonial or whether formal or informally denominated
   
 + demography
-  
 + disease
-  
 + earthquake
-  
 + economic migration
 + education
 + embargoes
@@ -44,7 +41,6 @@
 + fire
 + foreign relations
 + Freemasons
-
 + gambling
 
 + **gender**: discussions of the innate or socialised characteristics of men and women, or the laws or customs that effect individuals of different genders in different ways
@@ -91,7 +87,10 @@
 
 + **trade**: reports or discusses international trade, whether the practicalities or the diplomatic, environmental or military matters that effect it
 
-+ transportation
-+ wages
-+ war
-+ weather
++ **transportation**: reports or discussions of the practice of transportation, the removal of criminals to colonial settlements
+
++ **wages**: reports or discussions of local wages, whether verified or speculative, whether qualitative of quantitatively described
+
++ **war**: discussions of war, whether upcoming, current or past, declare or *de facto*; for discussions of illegal or unauthorised warfare, see *filibustering*.  
+
++ **weather**: discussions or reports of all natural atmospheric changes, whether mild or severe, whether positively or negatively described 
