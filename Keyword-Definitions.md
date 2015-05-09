@@ -46,8 +46,11 @@
 + fire
 + foreign relations
 + Freemasons
+
 + gambling
-+ gender
+
++ **gender**: discussions of the innate or socialised characteristics of men and women, or the laws or customs that effect individuals of different genders in different ways
+
 + government expenditure
 + government land
 + health
