@@ -28,15 +28,15 @@
   
 + **currency**: reports or discusses the nature, material composition or changes to units of currency, whether imperial, domestic, international or colonial or whether formal or informally denominated
   
-+ demography: reports or discusses the composition of peoples within a country, region, or locality, whether by gender, race, religion or other indicators. For specific enumerations, see *census*
++ **demography**: reports or discusses the composition of peoples within a country, region, or locality, whether by gender, race, religion or other indicators. For specific enumerations, see *census*
 
-+ disease: reports or discusses the spread or consequence of diseases, whether in a community or single individual; may also include discussions of cures or preventative measures
++ **disease**: reports or discusses the spread or consequence of diseases, whether in a community or single individual; may also include discussions of cures or preventative measures
 
-+ earthquake: reports the occurrence or aftermath of an earthquake
++ **earthquake**: reports the occurrence or aftermath of an earthquake
 
-+ economic migration: reports or discusses the migration of individuals&mdash;past, present or future&mdash; how have, are or will move from one location to another for economic reasons
++ **economic migration**: reports or discusses the migration of individuals&mdash;past, present or future&mdash; how have, are or will move from one location to another for economic reasons
 
-+ education: reports or discusses the nature, practice or consequences of education, whether private, public or personal
++ **education**: reports or discusses the nature, practice or consequences of education, whether private, public or personal
 
 + embargoes
 + emigration
