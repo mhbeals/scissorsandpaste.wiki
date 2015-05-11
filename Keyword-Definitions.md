@@ -38,15 +38,23 @@
 
 + **education**: reports or discusses the nature, practice or consequences of education, whether private, public or personal
 
-+ embargoes
-+ emigration
-+ fashion
-+ female emigration
-+ filibustering
-+ fire
-+ foreign relations
-+ Freemasons
-+ gambling
++ **embargoes**: reports or discusses formal embargoes, whether proposed or enacted
+
++ **emigration**: reports or discusses the permanent migration of individuals or groups out of the United Kingdom
+
++ **fashion**: reports or dicusses trends or innovations in fashion, whether male or female, imperial, domestic, foreign or colonial
+
++ **female emigration**: reports or discusses the permanent migration of women, whether forced or voluntary, out of the United Kingdom
+
++ **filibustering**: reports or discusses the execution of illegal or unauthorised acts of war by one group on behalf of their nation against another group or nation; for actions undertaking in legally declared war, or war that has become established through sustained actions by government, see *war*
+
++ **fire**: reports or discussess the occurance or repercussions of a fire, whether caused by accident, arson or natural disastor
+
++ **foreign relations**: reports or discusses the political, diplomatic or cultural exchange of two independent nations; for relations between the United States and the United Kingdom, specifically, see *Anglo-American relations*
+
++ **Freemasons**: reports or discusses the activities, character or membership of the Freemasons organisations, whether confirmed or rumour
+
++ **gambling**: reports or discussess the practice of gambling, whether abstractly or specifically, excluding activities such as insurance and land speculation
 
 + **gender**: discussions of the innate or socialised characteristics of men and women, or the laws or customs that effect individuals of different genders in different ways
 
