@@ -42,61 +42,97 @@
 
 + **emigration**: reports or discusses the permanent migration of individuals or groups out of the United Kingdom
 
-+ **fashion**: reports or dicusses trends or innovations in fashion, whether male or female, imperial, domestic, foreign or colonial
++ **fashion**: reports or discusses trends or innovations in fashion, whether male or female, imperial, domestic, foreign or colonial
 
 + **female emigration**: reports or discusses the permanent migration of women, whether forced or voluntary, out of the United Kingdom
 
 + **filibustering**: reports or discusses the execution of illegal or unauthorised acts of war by one group on behalf of their nation against another group or nation; for actions undertaking in legally declared war, or war that has become established through sustained actions by government, see *war*
 
-+ **fire**: reports or discussess the occurance or repercussions of a fire, whether caused by accident, arson or natural disastor
++ **fire**: reports or discusses the occurrence or repercussions of a fire, whether caused by accident, arson or natural disaster
 
 + **foreign relations**: reports or discusses the political, diplomatic or cultural exchange of two independent nations; for relations between the United States and the United Kingdom, specifically, see *Anglo-American relations*
 
 + **Freemasons**: reports or discusses the activities, character or membership of the Freemasons organisations, whether confirmed or rumour
 
-+ **gambling**: reports or discussess the practice of gambling, whether abstractly or specifically, excluding activities such as insurance and land speculation
++ **gambling**: reports or discusses the practice of gambling, whether abstractly or specifically, excluding activities such as insurance and land speculation
 
 + **gender**: discussions of the innate or socialised characteristics of men and women, or the laws or customs that effect individuals of different genders in different ways
 
 + government expenditure
 + government land
 + health
-+ humour
+
++ humour: defunct. See <textDesc purpose>
+
 + land speculation
+
 + longevity
+
 + manufacturing
+
 + marriage
+
 + meeting
+
 + military
+
 + mining
+
 + mutiny
+
 + national characteristics
+
 + nationalism
+
 + Native Americans
+
 + navy
+
 + newspapers
+
 + obituary
+
 + output
+
 + post
+
 + prices
+
 + privateering
+
 + rebellion
+
 + religion
+
 + reprinting
+
 + revolution
+
 + settlement description
+
 + shipping news
+
 + shipwreck
+
 + slave rebellion
+
 + slavery
+
 + society
+
 + songs
-+ Spanish Empire
-+ speeches
-+ taxation
-+ textiles
-+ theatre
-+ timber trade
+
++ **Spanish Empire**: reports or discusses the activities or relations with imperial Spain, particularly Anglo-Spanish relations
+
++ **speeches**: contains or describes a speech, in part or full
+
++ **taxation**: reports or discusses taxation, at any level, whether this regards its implementation, continuation or removal
+
++ **textiles**: reports or discusses the creation, sale or consumption of textile products in text or via statistical measures
+
++ **theatre**: reports or discusses theatre productions, the publications of scripts, or the process of theatre-going, whether past, present or future
+
++ timber trade: defunct.
 
 + **trade**: reports or discusses international trade, whether the practicalities or the diplomatic, environmental or military matters that effect it
 
@@ -106,4 +142,4 @@
 
 + **war**: discussions of war, whether upcoming, current or past, declare or *de facto*; for discussions of illegal or unauthorised warfare, see *filibustering*.  
 
-+ **weather**: discussions or reports of all natural atmospheric changes, whether mild or severe, whether positively or negatively described 
++ **weather**: discussions or reports of all natural atmospheric changes, whether mild or severe, whether positively or negatively described
