@@ -64,15 +64,15 @@
 
 + humour: defunct. See <textDesc purpose>
 
-+ land speculation
++ land speculation: discusses or reports on the purchase of lands, whether public or private, for the purpose of resale or lease
 
-+ longevity
++ longevity: discusses or reports on the means or appearance of unnaturally long life, whether in man or animal
 
-+ manufacturing
++ manufacturing: discusses or reports on the manufacturing sector, whether broadly or in specific instances, in its creations, support, failures, successes, output and sale
 
-+ marriage
++ marriage: discusses or reports on marriage, real or fictional, including courtship, betrothals, weddings, marital life, divorce and annulments 
 
-+ meeting
++ meeting: discusses or reports on the meeting of a specific group, excluding the conveying of governmental bodies, such as the legislature
 
 + military
 
