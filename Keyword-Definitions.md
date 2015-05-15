@@ -58,69 +58,63 @@
 
 + **gender**: discussions of the innate or socialised characteristics of men and women, or the laws or customs that effect individuals of different genders in different ways
 
-+ government expenditure
-+ government land
-+ health
++ **health**: discusses the means of achieving or the appearance of health; for discussions of ill health, see *disease*
 
-+ humour: defunct. See <textDesc purpose>
++ **land speculation**: discusses or reports on the purchase of lands, whether public or private, for the purpose of resale or lease
 
-+ land speculation: discusses or reports on the purchase of lands, whether public or private, for the purpose of resale or lease
++ **longevity**: discusses or reports on the means or appearance of unnaturally long life, whether in man or animal
 
-+ longevity: discusses or reports on the means or appearance of unnaturally long life, whether in man or animal
++ **manufacturing**: discusses or reports on the manufacturing sector, whether broadly or in specific instances, in its creations, support, failures, successes, output and sale
 
-+ manufacturing: discusses or reports on the manufacturing sector, whether broadly or in specific instances, in its creations, support, failures, successes, output and sale
++ **marriage**: discusses or reports on marriage, real or fictional, including courtship, betrothals, weddings, marital life, divorce and annulments 
 
-+ marriage: discusses or reports on marriage, real or fictional, including courtship, betrothals, weddings, marital life, divorce and annulments 
++ **meeting**: discusses or reports on the meeting of a specific group, excluding the conveying of governmental bodies, such as the legislature
 
-+ meeting: discusses or reports on the meeting of a specific group, excluding the conveying of governmental bodies, such as the legislature
++ **military**: discusses or reports on the activities, movements, or recognition of the army, regardless of nation.  For engagements in battle, see *war*
 
-+ military
++ **mining**: discusses or reports on the creation, closure or output of mines; for deaths or ill health as a result of mining, consider the addition of *disease* or *accidents* as appropriate
 
-+ mining
++ **mutiny**: discusses or report on the mutiny of crew on board a ship, whether naval or civilian. For conflict on board ship by slave, see *slave rebellion*
 
-+ mutiny
++ **national characteristics**: discusses or details characteristics, physical, mental or social, that are associated with particular nationalities or ethnic groups, whether positive or pejorative, whether stereotypical or unusual
 
-+ national characteristics
++ **nationalism**: discusses or reports on activities related to nationalism, whether the tone is positive or negative
 
-+ nationalism
++ **Native Americans**:
 
-+ Native Americans
++ **navy**:
 
-+ navy
++ **newspapers**:
 
-+ newspapers
++ **obituary**:
 
-+ obituary
++ **post**:
 
-+ output
++ **prices**:
 
-+ post
++ **privateering**:
 
-+ prices
++ **rebellion**:
 
-+ privateering
++ **religion**:
 
-+ rebellion
++ **reprinting**:
 
-+ religion
++ **revolution**:
 
-+ reprinting
++ **settlement description**:
 
-+ revolution
++ **shipping news**:
 
-+ settlement description
++ **shipwreck**: discusses or reports on accidents at sea in which the ship is wrecked or substantially damaged; for naval battles, see *war*
 
-+ shipping news
++ **slave rebellion**: discusses or reports on specific incidents or general trends or threats of rebellions, whether small or large scale, by slaves. Does not include acts of individual defiance such as running away or machine breaking
 
-+ shipwreck
++ **slavery**: discusses or reports specific incidents within the system of chattel slavery, regardless of location or legality
 
-+ slave rebellion
++ **society**: discusses or reports on activities associated with social gatherings, regardless of ranks, such as balls, pageants, weddings, festivals or parades
 
-+ slavery
-
-+ society
-
-+ songs
++ **songs**: contains or describes a song, in part or full
 
 + **Spanish Empire**: reports or discusses the activities or relations with imperial Spain, particularly Anglo-Spanish relations
 
