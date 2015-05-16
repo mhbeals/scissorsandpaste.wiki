@@ -80,15 +80,15 @@
 
 + **nationalism**: discusses or reports on activities related to nationalism, whether the tone is positive or negative
 
-+ **Native Americans**:
++ **Native Americans**: discusses the activities, character or composition of an individuals or groups of peoples indigenous to the Americas broadly defined 
 
-+ **navy**:
++ **navy**: discusses or reports on the activities, movements, or recognition of the navy, regardless of nation.  For engagements in battle, see *war*
 
-+ **newspapers**:
++ **newspapers**: discusses or comments upon the medium of periodical publishing, whether or not in jest
 
-+ **obituary**:
++ **obituary**: reports on the death of one or more individuals
 
-+ **post**:
++ **post**: reporting on transit, dispatch or receipt of the post
 
 + **prices**:
 
