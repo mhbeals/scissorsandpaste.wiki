@@ -90,21 +90,21 @@
 
 + **post**: reporting on transit, dispatch or receipt of the post
 
-+ **prices**:
++ **prices**: discusses or reports on the prices of goods, whether retail or wholesale
 
-+ **privateering**:
++ **privateering**: discusses or reports on the activities or legality of state-sponsored navel engagements by civilian ships; for discussions or reports of state-run ships, see *navy*; for discussions of illegal or unauthorised warfare, see *filibustering* 
 
-+ **rebellion**:
++ **rebellion**: discusses or reports on any uprising of individual against their government or employers, whether organised or spontaneous, violent or obstructionist (such as boycotts or strikes); excludes uprising by slaves, which should be included under *slave rebellion*
 
-+ **religion**:
++ **religion**: discusses any aspect, positive or negative, of any religion, past or present, or the activities, supposed or verified, undertaking under the auspicious of its leaders or in its name
 
-+ **reprinting**:
++ **reprinting**: discusses the process of reprinting of textual or visual material, whether authorised or not
 
-+ **revolution**:
++ **revolution**: discusses any uprising against the established government with the explicit intention of overthrowing that government or political system, whether enjoying long-term success or not; for short-lived unsuccessful revolutions, see *rebellion*
 
-+ **settlement description**:
++ **settlement description**: discusses or reports on the characteristics of a location deemed appropriate for immigration, whether established or frontier, whether within or beyond the imperial holdings of the immigrants nation of origin, including its geography, society, and economy; for discussion of the nature of settlement politics, see *colonial politics*; for discussion or reports on the actions of settlement governments, see *colonial government*
 
-+ **shipping news**:
++ **shipping news**: discusses or reports on the departure, transit, arrival or loss of shipping, regardless of ownership, origin or destination
 
 + **shipwreck**: discusses or reports on accidents at sea in which the ship is wrecked or substantially damaged; for naval battles, see *war*
 
